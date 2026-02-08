@@ -66,6 +66,7 @@ const Portfolio = () => {
             src={image}
             style={{ height: "90%", width: "100%", objectFit: "cover" }}
             alt={imageAltText}
+            className="slideInLeft"
           />
         </div>
         <div className="container">
